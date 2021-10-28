@@ -1,0 +1,1 @@
+Assessment prioritization involves retrieving and summarizing from various sources.  In order to create a simpler process for assessment prioritization in 2022 and in future years, detailed steps are provided below.  
