@@ -18,6 +18,7 @@ The results from new assessments will be used to update multiple factors and cal
 ### NWFSC HKL Survey
 
 ### Maturity Samples
+Maturity sample collection information is available in the data warehouse.  However, the data warehouse does not contain information detailing which samples have been read for maturity. This information needs to be obtained directly from Melissa Head (NWFSC). The maturity collections read and unread by species and source has been entered into a file called "maturity_reads.csv". At the start of the assessment prioritization process new collections need to be entered for the last two years and any samples that have been read in that period, those entries will need to be updated.
 
 ## Commercial BDS Data
 
